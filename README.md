@@ -16,7 +16,7 @@ I’m currently working as a **DevOps Engineer**, bringing together automation, 
 ## 🌐 Connect with Me
 [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/20513319/nikos-zapantis) 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2.svg?logo=LinkedIn&logoColor=white)](https://www.linkedin.com/in/nikos-zapantis-734175319/) 
-[![Portfolio](https://img.shields.io/badge/badge/Portfolio-111827?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://nikos-zapantis.web.app/) 
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://nikos-zapantis.web.app/) 
 
 ---
 
